@@ -10,7 +10,7 @@ A clean, beginner-friendly guide to learning **Embedded Systems**, mastering **E
 
 | Goal | Open |
 | :--- | :--- |
-| Follow a week-by-week study schedule | [6-Month Roadmap](6-month-roadmap.md) |
+| Follow a week-by-week study schedule | [6-Month Roadmap](roadmap-6-month-.md) |
 | Understand C & hardware-level concepts | [C Fundamentals](c-fundamentals.md) |
 | Solve hands-on bit & memory problems | [Coding Challenges](coding-challenges.md) |
 | Practice for technical interviews | [Interview Q&A](interview-qna.md) |
