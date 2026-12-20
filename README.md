@@ -46,7 +46,8 @@ If you are starting from scratch, move through these files in order:
 
 ## 📺 Free Video Playlists (In Order)
 
-1. **[Basics of Embedded Systems (Playlist)](https://www.youtube.com/watch?v=3AXDli9tQMopp=0gcJCZAGa94AFGB0)** — Connect standard C syntax to real embedded hardware.
+1. **[Basics of Embedded Systems (Playlist)](https://www.youtube.com/watch?v=3AXDli9tQMopp=0gcJCZAGa94AFGB0)** — Connect** — Start here for core vocabulary, architecture, and fundamentals.
+2. **[Embedded C Programming (Playlist)](https://www.youtube.com/watch?v=9wqvDPfjGvo&list=PLUQpHm_JtukKo2fvS9d8hqc7n1dgAyXBN&pp=0gcJCZAGa94AFGB0)** — Connect standard C syntax to real embedded hardware.
 3. **[Bootlin (Channel)](https://www.youtube.com/@Bootlin)** — Move beyond microcontrollers into Embedded Linux, bootloaders, kernel, and drivers.
 4. **[The Linux Foundation (Channel)](https://www.youtube.com/@LinuxfoundationOrg)** — Broader Linux and open-source ecosystem basics.
 
