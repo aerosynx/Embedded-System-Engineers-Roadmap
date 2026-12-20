@@ -121,6 +121,51 @@ Start a **Debug Diary**. Intentionally trigger and fix these 8 classic bugs:
 * **Week 17 (Synchronization):** Queues, binary/counting semaphores, mutexes, event flags, task notifications, and ISR-to-task handoffs.
 * **Week 18 (RTOS Failure Modes):** Race conditions, deadlocks, starvation, priority inversion/inheritance, and stack high-water marks.
 * **Mini-Project:**
-  ```text
-  Sensor Task ──► Queue ──► Processing Task ──► UART Task
-  Button ISR  ──► Event/Notification
+  > `Sensor Task ──► Queue ──► Processing Task ──► UART Task`  
+  > `Button ISR  ──► Event / Notification`
+
+Include one mutex-protected resource, one timeout/recovery path, and a documented queue-full policy.
+
+---
+
+## Phase 7 — Capstone Portfolio Project (Weeks 19–21)
+
+Skip tiny copied demos. Build **one reliable, well-documented system**.
+
+### Recommended Build: Multi-Sensor Data Logger
+> `I²C/SPI Sensor ──► Acquisition Task ──► Queue ──► Processing`  
+> `  ├── SPI Storage / Display`  
+> `  └── UART Command & Telemetry`
+
+* **Must include:** Interrupts or DMA, Watchdog, CRC error checking, framed protocol, state machine, timeout/retry logic, and fault counters.
+* **Must test:** Disconnected sensor, invalid commands, corrupted frames, full queue, and rapid UART flooding.
+* **GitHub Repo Checklist:** Problem statement, block diagram, pinout table, build/flash instructions, measured results, known limitations, and a short demo video/GIF.
+
+---
+
+## Phase 8 — Interviews & Specialization (Weeks 22–24)
+
+Start applying and interviewing before Week 22. Use these final weeks to sharpen your storytelling.
+
+### Weekly Interview Routine
+* Answer 5 Embedded C questions out loud.
+* Solve 2 timed coding/bit-manipulation exercises.
+* Draw 1 system block diagram from memory.
+* Practice your project pitch: *Problem → Architecture → Your Code → Hardest Bug → How You Fixed It → Results.*
+
+### Pick ONE Specialization Branch Next
+* **MCU / Firmware / RTOS:** Bootloaders, linker scripts, FreeRTOS/Zephyr, low-power design, BLE/USB/CAN/OTA.
+* **Embedded Linux / Drivers:** Processes/IPC, cross-compilation, U-Boot, Linux Kernel, Device Tree, Yocto/Buildroot, kernel modules.
+* **Hardware / PCB:** Schematic capture, power trees, EMI/EMC, layout return paths, board bring-up.
+* **Automotive & Safety:** CAN/CAN FD, LIN, UDS diagnostics, AUTOSAR basics, static analysis, functional safety.
+* **FPGA / Digital Design:** Verilog/SystemVerilog, RTL simulation, static timing analysis, BRAM/FIFO.
+* **Motor Control / Power:** PWM dead-time, synchronized ADC, PID control loops, low-voltage protection.
+
+---
+
+## 📚 Official Learning References
+
+* **[STMicroelectronics STM32 Step-by-Step](https://wiki.st.com/stm32mcu/wiki/STM32StepByStep%3AGetting_started_with_STM32_%3A_STM32_step_by_step)** — Official hands-on labs for GPIO, timers, ADC, DMA, UART, SPI, and I²C.
+* **[STM32 Online Training](https://www.st.com/content/st_com/en/support/learning/stm32-online-training.html)** — Free MOOCs covering CubeMX/HAL, FreeRTOS, security, and low power.
+* **[Zephyr Project Docs](https://docs.zephyrproject.org/latest/introduction/index.html)** — Modern RTOS kernel, drivers, and devicetree concepts.
+* **[Linux Kernel HOWTO](https://docs.kernel.org/process/howto.html)** — Official newcomer guide for those moving toward Embedded Linux.
